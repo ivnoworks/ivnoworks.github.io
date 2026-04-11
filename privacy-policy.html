@@ -67,9 +67,10 @@
         <p class="subtitle">Last Pixel — Android Game by <a href="https://ivnoworks.com">IvnoWorks</a> &bull; Effective: April 5, 2026</p>
 
         <div class="highlight">
-            <strong>Summary:</strong> Last Pixel does not collect, store, or transmit any personal data.
-            The game runs entirely on your device. Third-party ads (Google AdMob) may collect
-            standard advertising data subject to Google's own privacy policy.
+            <strong>Summary:</strong> Last Pixel does not collect personally identifiable information.
+            The game uses Google Firebase Analytics and Crashlytics to collect anonymous usage and
+            crash data to improve the game, and Google AdMob for advertising. All three services
+            are provided by Google and subject to Google's own privacy policy.
         </div>
 
         <h2>1. Information We Collect</h2>
@@ -77,10 +78,17 @@
         <ul>
             <li>No account creation or sign-in required</li>
             <li>No name, email, phone number, or address collected</li>
-            <li>No location data accessed</li>
+            <li>No precise location data accessed</li>
             <li>No contacts, photos, or files accessed</li>
-            <li>No analytics or tracking SDKs included</li>
         </ul>
+        <p>The app does include the following Google SDKs, which collect anonymous, aggregated data:</p>
+        <ul>
+            <li><strong>Firebase Analytics</strong> — anonymous app usage events (sessions, screen views, gameplay events), device model, OS version, app version, approximate region (from IP), and the Android Advertising ID. Used for understanding aggregate player behavior and improving the game.</li>
+            <li><strong>Firebase Crashlytics</strong> — crash reports, stack traces, device model, OS version, and app version. Used for diagnosing and fixing crashes.</li>
+            <li><strong>Google AdMob</strong> — device identifiers, Android Advertising ID, and ad interaction data. Used for delivering rewarded ads.</li>
+            <li><strong>Google User Messaging Platform (UMP)</strong> — your ad consent choice and region. Used to comply with GDPR and similar regulations.</li>
+        </ul>
+        <p>None of this data is personally identifiable, and it is not sold or shared with third parties beyond Google. All transmission occurs over HTTPS.</p>
 
         <h2>2. Data Stored on Your Device</h2>
         <p>The game stores the following data <strong>locally on your device only</strong> using Android SharedPreferences:</p>
@@ -90,7 +98,8 @@
             <li>Cosmetic selections (trail color, eye style, glow color)</li>
             <li>Achievement unlock status</li>
         </ul>
-        <p>This data never leaves your device and is deleted when you uninstall the app.</p>
+        <p>This local data never leaves your device and is deleted when you uninstall the app.
+        You can also wipe it manually at any time via <strong>Settings &rarr; Reset Stats</strong> inside the game.</p>
 
         <h2>3. Advertising & Monetization</h2>
         <p>Last Pixel is a free game that is monetized through advertisements. The app uses the following third-party service:</p>
@@ -115,16 +124,22 @@
         </ul>
 
         <h2>6. Data Security</h2>
-        <p>All game data is stored locally on your device using Android's private storage.
-        No data is transmitted to our servers. The app is configured with
-        <code>android:allowBackup="false"</code> to prevent unintended data exposure through device backups.</p>
+        <p>All local game data is stored on your device using Android's private storage. The app is
+        configured with <code>android:allowBackup="false"</code> to prevent unintended data exposure
+        through device backups. IvnoWorks does not operate its own servers &mdash; all analytics,
+        crash reporting, and ad data is sent directly from your device to Google over HTTPS
+        and handled according to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
 
-        <h2>7. Changes to This Policy</h2>
+        <h2>7. Data Deletion</h2>
+        <p>You can request deletion of any data Last Pixel may hold about you. For full instructions,
+        see our <a href="data-deletion.html">Data Deletion page</a>.</p>
+
+        <h2>8. Changes to This Policy</h2>
         <p>We may update this privacy policy from time to time. Changes will be posted on this page
         with an updated effective date. Continued use of the app after changes constitutes
         acceptance of the revised policy.</p>
 
-        <h2>8. Contact</h2>
+        <h2>9. Contact</h2>
         <p>If you have questions about this privacy policy, contact us at:</p>
         <p>Contact: <a href="mailto:contact@ivnoworks.com">contact@ivnoworks.com</a></p>
         <p>Support: <a href="mailto:support@ivnoworks.com">support@ivnoworks.com</a></p>
